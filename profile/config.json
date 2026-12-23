@@ -1,21 +1,50 @@
 {
-  "username": "",
+  "username": "kevinleao627-slkzinn",
   "name": "KEVIN",
   "fullName": "Kevin Leão Sampaio",
   "role": "Desenvolvedor backend | estudando Engenharia de IA",
   "study": "Engenharia da Computação com foco em IA",
   "about": [
-    ["estudando Engenharia de IA", "agora"],
+    ["estudando Engenharia de backend e IA", "agora"],
     ["desenvolvendo APIs e sistemas escaláveis", "backend"],
     ["resolvendo problemas e construindo software", "prática"],
     ["cursando Engenharia da Computação com foco em IA", "estudos"],
     ["init: base para ser um engenheiro de software de alto nível", "meta"]
   ],
   "stack": ["TypeScript", "JavaScript", "Node.js", "React", "Java", "Spring Boot", "Python", "PostgreSQL", "Docker", "Git", "Postman"],
-  "projects": [],
+  "projects": [
+  {
+    "name": "fincore-api",
+    "url": "https://github.com/kevinleao627-slkzinn/fincore-api",
+    "description": "API REST de gerenciamento de finanças pessoais, com autenticação JWT e integração com banco de dados PostgreSQL.",
+    "language": "Java, Spring Boot",
+    "tags": ["API"]
+  },
+  {
+    "name": "nexbyte-ecommerce",
+    "url": "https://github.com/kevinleao627-slkzinn/nexbyte-ecommerce",
+    "description": "E-commerce full stack de tecnologia e periféricos, com pagamento simulado.",
+    "language": "Java, React",
+    "tags": ["Spring Boot", "React", "PostgreSQL"]
+  },
+  {
+    "name": "API-REST",
+    "url": "https://github.com/kevinleao627-slkzinn/API-REST",
+    "description": "API REST de cadastro de clientes com busca de endereço pelo ViaCEP.",
+    "language": "Java, Spring Boot",
+    "tags": ["Spring Boot", "JPA", "H2"]
+  },
+  {
+    "name": "Portão automático",
+    "url": "https://github.com/kevinleao627-slkzinn/Port-o-autom-tico",
+    "description": "Sistema de automação de portão com Arduino e ESP8266, permitindo controle remoto via aplicativo.",
+    "language": "Arduino, ESP8266",
+    "tags": ["Arduino", "ESP8266"]
+  }
+],
   "links": {
     "instagram": "https://www.instagram.com/kevinleao_kls/",
     "linkedin": "https://www.linkedin.com/in/kevin-le%C3%A3o-5033382ab/",
-    "email": ""
+    "email": "kevinleao627@gmail.com"
   }
 }
