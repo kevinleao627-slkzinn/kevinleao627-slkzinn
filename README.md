@@ -1,8 +1,8 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Kevin Leão Sampaio, Desenvolvedor backend | estudando Engenharia de IA"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Kevin Leão Sampaio, Desenvolvedor backend | Estudando Engenharia de IA"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Sobre mim: estudando Engenharia de backend e IA; desenvolvendo APIs e sistemas escaláveis; resolvendo problemas e construindo software; cursando Engenharia da Computação com foco em IA; init: base para ser um engenheiro de software de alto nível"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Sobre mim: Estudando Engenharia de backend e IA; Desenvolvendo APIs e sistemas escaláveis; Resolvendo problemas e construindo software; Cursando Engenharia da Computação com foco em IA; Init: base para ser um engenheiro de software de alto nível"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Node.js, React, Java, Spring Boot, Python, PostgreSQL, Docker, Git, Postman"></picture>
