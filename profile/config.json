@@ -2,14 +2,14 @@
   "username": "kevinleao627-slkzinn",
   "name": "KEVIN",
   "fullName": "Kevin Leão Sampaio",
-  "role": "Desenvolvedor backend | estudando Engenharia de IA",
-  "study": "Engenharia da Computação com foco em IA",
+  "role": "Desenvolvedor backend | Estudando Engenharia de IA",
+  "study": "Engenharia da Computação com Inteligência Artificial",
   "about": [
-    ["estudando Engenharia de backend e IA", "agora"],
-    ["desenvolvendo APIs e sistemas escaláveis", "backend"],
-    ["resolvendo problemas e construindo software", "prática"],
-    ["cursando Engenharia da Computação com foco em IA", "estudos"],
-    ["init: base para ser um engenheiro de software de alto nível", "meta"]
+    ["Estudando Engenharia de backend e IA", "agora"],
+    ["Desenvolvendo APIs e sistemas escaláveis", "backend"],
+    ["Resolvendo problemas e construindo software", "prática"],
+    ["Cursando Engenharia da Computação com foco em IA", "estudos"],
+    ["Init: base para ser um engenheiro de software de alto nível", "meta"]
   ],
   "stack": ["TypeScript", "JavaScript", "Node.js", "React", "Java", "Spring Boot", "Python", "PostgreSQL", "Docker", "Git", "Postman"],
   "projects": [
